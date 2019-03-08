@@ -10,5 +10,6 @@ Add projects to the solution
 `dotnet sln add ./src/lib/lib.csproj`
 
 Add reference of project in another project
-`dotnet add reference ../../src/CalciCi/CalciCi.csproj`
+`dotnet add reference <path of the project>
+dotnet add reference ../../src/CalciCi/CalciCi.csproj`
 
