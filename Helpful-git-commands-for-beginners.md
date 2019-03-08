@@ -16,4 +16,4 @@ Change the current working directory to the local repository where you want to c
 * Create lightweight tag with `git tag Lib.1.0.0`
 * Creating an annotated tag `git tag -a v1.4 -m "my version 1.4"`
 * To push the tag to server `git push origin <tagname>`
-* Push multiple tags 'git push origin --tags'
+* Push multiple tags ``git push origin --tags``
