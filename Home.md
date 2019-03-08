@@ -9,7 +9,7 @@ Create class library with directory name
 Add projects to the solution
 `dotnet sln add ./src/lib/lib.csproj`
 
-Add reference of project in another project
-`dotnet add reference <path of the project>`<br/>
+Add reference of project in another project<br/>
+`dotnet add reference <path of the reference project to be added>`<br/>
 `dotnet add reference ../../src/CalciCi/CalciCi.csproj`
 
